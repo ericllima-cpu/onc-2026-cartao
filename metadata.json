@@ -1,0 +1,6 @@
+{
+  "name": "ONC 2026 - Consulta Cartão de Acesso",
+  "description": "Aplicativo para consulta e download dos cartões de acesso da Olimpíada Nacional de Ciências (ONC 2026) via matrícula.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
